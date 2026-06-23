@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOMEWORK-BS-1</title>
+    <link rel="stylesheet" href="assets/css/Men_shirt.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/Men_pant.css">
+    <link rel="stylesheet" href="assets//css/profile.css">
+    <link
+      rel="stylesheet"
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  </head>
+  <body>
+        <div class="navbar fixed-top">
+        <div class="container">
+            <div class="navbar-brand ">
+                <a href="#" class=" text-decoration-none title fw-bold h3"><i class="fa-regular fa-gem"  style="color: #F59E0B;"></i>aura <span style="color: #C5A880;">fashlon</span></a>
+            </div>
+             <button 
+                    class="btn border-0 d-lg-none" 
+                    type="button" 
+                    data-bs-toggle="offcanvas" 
+                    data-bs-target="#mobileMenu">
+                    <i class="fa-solid fa-bars fs-4"></i>
+                </button>
+            <ul class="nav d-none d-lg-flex">
+                <li class="nav-item"><a href="../Homework-bs-1/index.html" class="nav-link">ទំព័រដើម</a></li>
+                
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                     ប្រភេទទំនិញ
+                     </a>
+                    <ul class=" dropdown-menu overflow-hidden ">
+                        <li><a href="../Homework-bs-1/Men_shirt.html" class=" dropdown-item">អាវបុរស</a></li>
+                        <li><a href="../Homework-bs-1/Men_pant.html" class=" dropdown-item">ខោបុរស</a></li>
+                        <li><a href="../Homework-bs-1/girl_shirt.html" class=" dropdown-item">អាវនារី</a></li>
+                        <li><a href="../Homework-bs-1/girl_pant.html" class=" dropdown-item">ខោនារី</a></li>
+                        <li><a href="../Homework-bs-1/Shoes.html" class=" dropdown-item">ស្បែកជើង</a></li>
+                        <li><a href="#" class=" dropdown-item">Accessories</a></li>
+
+                    </ul>
+                   </li> 
+                <li class="nav-item"><a href="#" class="nav-link">កន្ត្រកទំនិញ</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Profile</a></li>
+            </ul>
+             <div class="d-flex gap-3 align-items-center d-lg-flex d-none">
+                    <!-- Cart with badge -->
+                    <div class="cart-wrapper">
+                    <a href="#"><i class=" text-black h4 fa-solid fa-cart-shopping mb-0"></i></a>
+                    <a href="#" class="number fw-bold">3</a>
+                    </div>
+                    <!-- User button -->
+                    <a href="#" class="text-decoration-none btn btn-dark text-light box">
+                    <i class="fa-solid fa-user"></i>គណនីខ្ញុំ </a>     
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== OFFCANVAS MENU ===== -->
+<div class="offcanvas offcanvas-top" data-bs-backdrop="true" data-bs-scroll="false"  tabindex="-1" id="mobileMenu">
+    <div class="container">
+        <div class="offcanvas-header d-flex  justify-content-between">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <i class="fa-regular fa-gem text-warning h3 d-inline-block"></i>
+      <span class="aura fw-bold h3">AURA</span>
+      <span class="fashion fw-bold h3">FASHION</span>
+    </a>
+    <button 
+                    class="btn border-0 d-lg-none" 
+                    type="button" 
+                    data-bs-toggle="offcanvas" 
+                    data-bs-target="#mobileMenu">
+                    <i class="fa-solid fa-bars fs-4"></i>
+                </button>
+  
+    </div>
+
+  <div class="offcanvas-body " aria-labelledby="offcanvasDarkNavbarLabel">  
+    <ul class="nav flex-column ">
+      <li class="nav-item"><a href="../Homework-bs-1/index.html" class="nav-link text-black fw-bold mb-3">ទំព័រដើម</a></li>
+
+      <li class="nav-item">
+        <a class="nav-link text-black fw-bold mb-3" data-bs-toggle="collapse" href="#categoryCollapse">
+          ប្រភេទទំនិញ <i class="fa-solid fa-chevron-down ms-1 small"></i>
+        </a>
+        <div class="collapse ps-3" id="categoryCollapse">
+          <ul class="nav flex-column">
+            <li><a href="../Homework-bs-1/Men_shirt.html" class="nav-link py-1 text-black fw-bold mb-3">អាវបុរស</a></li>
+            <li><a href="../Homework-bs-1/Men_pant.html"  class="nav-link py-1 text-black fw-bold mb-3">ខោបុរស</a></li>
+            <li><a href="../Homework-bs-1/girl_shirt.html" class="nav-link py-1 text-black fw-bold mb-3">អាវនារី</a></li>
+            <li><a href="../Homework-bs-1/girl_pant.html"  class="nav-link py-1 text-black fw-bold mb-3">ខោនារី</a></li>
+            <li><a href="../Homework-bs-1/Shoes.html"      class="nav-link py-1 text-black fw-bold mb-3">ស្បែកជើង</a></li>
+            <li><a href="#"                                class="nav-link py-1 text-black fw-bold mb-3">Accessories</a></li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="nav-item"><a href="#" class="nav-link text-black fw-bold mb-3">កន្ត្រកទំនិញ</a></li>
+      <li class="nav-item"><a href="#" class="nav-link text-black fw-bold mb-3">Profile</a></li>
+    </ul>
+
+    <!-- Cart -->
+    <div class=" d-flex gap-3 align-items-center mt-3">
+      <div class="cart-wrapper">
+        <i class="fa-solid h5 fa-bag-shopping"></i>
+        <span class="number-card">3</span>
+      </div>
+    </div>
+
+  </div>
+  </div>
+</div>
+    <div class="benner">
+      <div class="overflow ">
+        <div class="container">
+          <div class="text-center py-5 ">
+            <h3 class="h3 fw-bold text-light mt-5 ">គណនីរបស់ខ្ញុំ</h3>
+            <p class="text-light mt-2 ">
+              គ្រប់គ្រងព័ត៌មានផ្ទាល់ខ្លួន និងពិនិត្យមើលប្រវត្តិនៃការបញ្ជាទិញរបស់អ្នក
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section>
+        <div class="container">
+            <div class="row flex-wrap g-3">
+                <div class="col-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <img src="assets/imgs/IMG_7961.HEIC" alt="">
+                            <h2 class=" h3 fw-bold">សួស សុខា</h2>
+                            <p>សមាជិកកម្រិត Gold (AURA VIP)</p>
+                            <p>សមាជិកតាំងពី៖ ០១ / ០២ / ២០២៦</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class=" d-flex justify-content-between">
+                                <h3 class=" h6 fw-bold">ព័ត៌មានគណនីលម្អិត</h3>
+                                <a href="#" class=" btn btn-outline-danger">កែប្រែព័ត៏មាន</a>
+                            </div>
+                            <div>
+                                <span>
+                                    <h3>អាសយដ្ឋានអ៊ីមែល (Email)</h3>
+                                    <h3>sokha.sous@example.com</h3>
+                                </span>
+                                <span>
+                                    <h3>លេខទូរស័ព្ទ (Phone Number)</h3>
+                                    <h3>085 777 888</h3>
+                                </span>
+                            </div>
+                            <h3>អាសយដ្ឋានដឹកជញ្ជូនលម្អិត (Shipping Address)</h3>
+                            <h3>ផ្ទះលេខ ១២A ផ្លូវ ២៧១ សង្កាត់បឹងសាឡាង ខណ្ឌទួលគោក ភ្នំពេញ</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <span>ព័ត៌មានផ្ទាល់ខ្លួន</span>
+                            <span>ប្រតិបត្តិកម្មទិញ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class=" py-5 bg-dark sec-6">
+    <div class="container">
+        <div class="row g-3">
+            <div class="col-6 col-md-6 col-lg-4">
+                <div class="in-card">
+                    <a href="#" class=" text-decoration-none title1 fw-bold h3"><i class="fa-regular fa-gem"  style="color: #F59E0B;"></i> <span class=" text-light">aura</span><span style="color: #C5A880;">fashlon</span></a><br><br><br>
+                    <p class=" paragrab">AURA Fashion គឺជាហាងលក់សម្លៀកបំពាក់ឈានមុខគេ ដែលផ្តល់ជូននូវម៉ូដសម្លៀកបំពាក់ថ្មីៗ ទាន់សម័យ គុណភាពល្អឥតខ្ចោះ និងតម្លៃសមរម្យបំផុតសម្រាប់បុរសនិងនារី។<br><br></p>
+                    <div class=" d-flex gap-2">
+                        <a href="#" class=" text-light icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class=" text-light icon "><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class=" text-light icon"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" class=" text-light icon"><i class="fa-brands fa-youtube"></i></a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="in-card">
+                    <h3 class=" fw-bold text-light h5">ទំព័ររហ័ស</h3>
+                    <div>
+                    <h4><a href="#" class=" text-decoration-none text-light py-2 ">ទំព័រដើម <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light py-2 ">ប្រភេទទំនិញ <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light py-2 ">កន្ត្រកទំនិញ <br></a></h4> 
+                    <h4><a href="#" class=" text-decoration-none text-light py-2 ">Profile</a></h4>
+                    </div> 
+                </div>
+            </div>
+            <div class=" col-6 col-md-3 col-lg-2">
+                <div class="in-card">
+                    <h3 class=" fw-bold text-light h5">ប្រភេទទំនិញ</h3>
+                    <div>
+                    <h4><a href="#" class=" text-decoration-none text-light p">អាវបុរស <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light">ខោបុរស <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light">អាវនារី <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light">ខោនារី</a></h4>
+                    </div> 
+                </div>
+            </div>
+            <div class="col-6 col-md-6 col-lg-4">
+                <div class="in-card">
+                    <div class="in-card">
+                    <h3 class=" fw-bold text-light h5">ព័ត៌មានទំនាក់ទំនង</h3>
+                    <div>
+                    <h4><a href="#" class=" text-decoration-none text-light"><i class="fa-solid fa-location-dot"></i> ផ្ទះលេខ ១២A ផ្លូវ ២៧១ សង្កាត់បឹងសាឡាង ខណ្ឌទួលគោក ភ្នំពេញ <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light"> <i class="fa-solid fa-phone"></i>+855 85 777 888 <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light"> <i class="fa-solid fa-envelope"></i>support@aurafashion.com <br></a></h4>
+                    </div> 
+                </div>
+                </div>
+            </div>
+            <div>
+                <h6 class="roller"></h6>
+                <h4 class=" title">© 2026 AURA Fashion. រក្សាសិទ្ធិគ្រប់យ៉ាង។</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+</html>

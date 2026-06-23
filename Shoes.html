@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOMEWORK-BS-1</title>
+    <link rel="stylesheet" href="assets/css/Men_shirt.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/Men_pant.css">
+    <link
+      rel="stylesheet"
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  </head>
+  <body>
+        <div class="navbar fixed-top">
+        <div class="container">
+            <div class="navbar-brand ">
+                <a href="#" class=" text-decoration-none title fw-bold h3"><i class="fa-regular fa-gem"  style="color: #F59E0B;"></i>aura <span style="color: #C5A880;">fashlon</span></a>
+            </div>
+             <button 
+                    class="btn border-0 d-lg-none" 
+                    type="button" 
+                    data-bs-toggle="offcanvas" 
+                    data-bs-target="#mobileMenu">
+                    <i class="fa-solid fa-bars fs-4"></i>
+                </button>
+            <ul class="nav d-none d-lg-flex">
+                <li class="nav-item"><a href="../Homework-bs-1/index.html" class="nav-link">ទំព័រដើម</a></li>
+                
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                     ប្រភេទទំនិញ
+                     </a>
+                    <ul class=" dropdown-menu overflow-hidden ">
+                        <li><a href="../Homework-bs-1/Men_shirt.html" class=" dropdown-item">អាវបុរស</a></li>
+                        <li><a href="../Homework-bs-1/Men_pant.html" class=" dropdown-item">ខោបុរស</a></li>
+                        <li><a href="../Homework-bs-1/girl_shirt.html" class=" dropdown-item">អាវនារី</a></li>
+                        <li><a href="../Homework-bs-1/girl_pant.html" class=" dropdown-item">ខោនារី</a></li>
+                        <li><a href="../Homework-bs-1/Shoes.html" class=" dropdown-item">ស្បែកជើង</a></li>
+                        <li><a href="#" class=" dropdown-item">Accessories</a></li>
+
+                    </ul>
+                   </li> 
+                <li class="nav-item"><a href="#" class="nav-link">កន្ត្រកទំនិញ</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Profile</a></li>
+            </ul>
+             <div class="d-flex gap-3 align-items-center d-lg-flex d-none">
+                    <!-- Cart with badge -->
+                    <div class="cart-wrapper">
+                    <a href="#"><i class=" text-black h4 fa-solid fa-cart-shopping mb-0"></i></a>
+                    <a href="#" class="number fw-bold">3</a>
+                    </div>
+                    <!-- User button -->
+                    <a href="#" class="text-decoration-none btn btn-dark text-light box">
+                    <i class="fa-solid fa-user"></i>គណនីខ្ញុំ </a>     
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== OFFCANVAS MENU ===== -->
+<div class="offcanvas offcanvas-top" data-bs-backdrop="true" data-bs-scroll="false"  tabindex="-1" id="mobileMenu">
+    <div class="container">
+        <div class="offcanvas-header d-flex  justify-content-between">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <i class="fa-regular fa-gem text-warning h3 d-inline-block"></i>
+      <span class="aura fw-bold h3">AURA</span>
+      <span class="fashion fw-bold h3">FASHION</span>
+    </a>
+    <button 
+                    class="btn border-0 d-lg-none" 
+                    type="button" 
+                    data-bs-toggle="offcanvas" 
+                    data-bs-target="#mobileMenu">
+                    <i class="fa-solid fa-bars fs-4"></i>
+                </button>
+  
+    </div>
+
+  <div class="offcanvas-body " aria-labelledby="offcanvasDarkNavbarLabel">  
+    <ul class="nav flex-column ">
+      <li class="nav-item"><a href="../Homework-bs-1/index.html" class="nav-link text-black fw-bold mb-3">ទំព័រដើម</a></li>
+
+      <li class="nav-item">
+        <a class="nav-link text-black fw-bold mb-3" data-bs-toggle="collapse" href="#categoryCollapse">
+          ប្រភេទទំនិញ <i class="fa-solid fa-chevron-down ms-1 small"></i>
+        </a>
+        <div class="collapse ps-3" id="categoryCollapse">
+          <ul class="nav flex-column">
+            <li><a href="../Homework-bs-1/Men_shirt.html" class="nav-link py-1 text-black fw-bold mb-3">អាវបុរស</a></li>
+            <li><a href="../Homework-bs-1/Men_pant.html"  class="nav-link py-1 text-black fw-bold mb-3">ខោបុរស</a></li>
+            <li><a href="../Homework-bs-1/girl_shirt.html" class="nav-link py-1 text-black fw-bold mb-3">អាវនារី</a></li>
+            <li><a href="../Homework-bs-1/girl_pant.html"  class="nav-link py-1 text-black fw-bold mb-3">ខោនារី</a></li>
+            <li><a href="../Homework-bs-1/Shoes.html"      class="nav-link py-1 text-black fw-bold mb-3">ស្បែកជើង</a></li>
+            <li><a href="#"                                class="nav-link py-1 text-black fw-bold mb-3">Accessories</a></li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="nav-item"><a href="#" class="nav-link text-black fw-bold mb-3">កន្ត្រកទំនិញ</a></li>
+      <li class="nav-item"><a href="#" class="nav-link text-black fw-bold mb-3">Profile</a></li>
+    </ul>
+
+    <!-- Cart -->
+    <div class=" d-flex gap-3 align-items-center mt-3">
+      <div class="cart-wrapper">
+        <i class="fa-solid h5 fa-bag-shopping"></i>
+        <span class="number-card">3</span>
+      </div>
+    </div>
+
+  </div>
+  </div>
+</div>
+
+
+    <div class="benner">
+      <div class="overflow ">
+        <div class="container">
+          <div class="text-center py-5 ">
+            <h3 class="h3 fw-bold text-light mt-5 ">ប្រភេទទំនិញទាំងអស់</h3>
+            <p class="text-light mt-2 ">
+              ស្វែងរកម៉ូដសម្លៀកបំពាក់
+              និងផលិតផលជាច្រើនជម្រើសតាមចំណង់ចំណូលចិត្តរបស់អ្នក
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="py-5 s-1">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-12 col-lg-3">
+            <div class="filter-card">
+              <!-- Header -->
+              <div class="d-flex justify-content-between align-items-center">
+                <h2 class="filter-title">
+                  <i class="bi bi-sliders"></i>
+                  ច្បាប់ទំនិញ
+                </h2>
+                <a href="#" class="clear-link">សម្អាត</a>
+              </div>
+
+              <hr class="divider" />
+
+              <!-- Search -->
+              <div class="section-label">ស្វែងរកតាមឈ្មោះ</div>
+              <div class="search-wrapper">
+                <input
+                  type="text"
+                  class="search-input"
+                  placeholder="វាយឈ្មោះទំនិញ..."
+                />
+                <i class="bi bi-search search-icon"></i>
+              </div>
+
+              <!-- Category -->
+              <div class="section-label">ជ្រើសរើសប្រភេទ</div>
+              <div class="category-list">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="cat1"
+                    checked
+                  />
+                  <label class="form-check-label" for="cat1">អាវបុរស</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="cat2" />
+                  <label class="form-check-label" for="cat2">ខោបុរស</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="cat3" />
+                  <label class="form-check-label" for="cat3">អាវនារី</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="cat4" />
+                  <label class="form-check-label" for="cat4">ខោនារី</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="cat5" />
+                  <label class="form-check-label" for="cat5">ស្បែកជើង</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="cat6" />
+                  <label class="form-check-label" for="cat6">Accessories</label>
+                </div>
+              </div>
+
+              <!-- Price -->
+              <div class="price-header">
+                <div class="section-label mb-0">តម្លៃអតិបរមា</div>
+                <div class="price-value-box" id="priceValue">$100.00</div>
+              </div>
+
+              <input
+                type="range"
+                class="price-range"
+                id="priceRange"
+                min="5"
+                max="100"
+                value="100"
+                oninput="
+                  document.getElementById('priceValue').textContent =
+                    '$' + Number(this.value).toFixed(2)
+                "
+              />
+
+              <div class="price-range-labels">
+                <span>$5.00</span>
+                <span>$100.00</span>
+              </div>
+            </div>
+          </div>
+          <div class=" col-6 col-lg-9">
+            <div class="box-1 shadow rounded-3 p-2">
+                <div class=" d-flex justify-content-between align-items-center text justify-content-center ">
+                    <h4 class=" text-body h6 ">បានរកឃើញទំនិញសរុប៖ 1 មុខ</h4>
+                    <div class=" d-flex  align-content-center ">
+                        <label for="#">តម្រៀបតាម៖</label>
+                        <select name="course" id="" class=" select">
+                          <option value="">ទំនិញពេញនិយម</option>
+                          <option value="">តម្លៃ៖​ ទាបទៅខ្ពស់</option>
+                          <option value="">តម្លៃ៖​ ខ្ពស់ទៅទាប</option>
+                          <option value="">ការវាយតម្លៃខ្ពស់</option>
+                        </select>  
+                    </div>
+            </div>
+            </div>
+            <div class="box-2 py-3">
+              <div class="row g-3">
+                <div class="col-12 col-lg-4">
+                  <div class="card rounded-4 border-0 shadow">
+                    <div class="card-img">
+                      <img src="assets/imgs/4.avif" alt="" />
+                      <span class="in-box-lokdach">លក់ដាច់</span>
+                    </div>
+                    <div class="card-body">
+                      <span class="h6">ស្បែកជើង</span>
+                      <p class="fw-bold text-black">
+                        ស្បែកជើងរត់កីឡា Premium Sneakers
+                      </p>
+                      <div class="d-flex gap-1">
+                        <a href="#"
+                          ><i
+                            class="fa-solid fa-star"
+                            style="color: #f59e0b"
+                          ></i
+                        ></a>
+                        <a href="#"
+                          ><i
+                            class="fa-solid fa-star"
+                            style="color: #f59e0b"
+                          ></i
+                        ></a>
+                        <a href="#"
+                          ><i
+                            class="fa-solid fa-star"
+                            style="color: #f59e0b"
+                          ></i
+                        ></a>
+                        <a href="#"
+                          ><i
+                            class="fa-solid fa-star"
+                            style="color: #f59e0b"
+                          ></i
+                        ></a>
+                        <a href="#"
+                          ><i
+                            class="fa-solid fa-star-half-stroke"
+                            style="color: #f59e0b"
+                          ></i
+                        ></a>
+                        <span>(4.8)</span>
+                      </div>
+                      <div class="d-flex justify-content-between">
+                        <span class="fw-bold h5">$45.00</span>
+                        <a
+                          href="#"
+                          class="text-decoration-none btn3 fw-bold"
+                          data-bs-toggle="modal"
+                          data-bs-target="#productModal-b"
+                        >
+                          <i class="fa-regular fa-eye"></i> មេីលលំអិត
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+</div>
+    </section>
+
+    <section class=" s-2 mb-5">
+      <div class="container">
+        <div class=" d-flex gap-3 justify-content-center">
+          <a href="#" class=" Icon "><i class="fa-solid fa-angles-left"></i></a>
+          <a href="#" class=" icon-1 shadow">1</a>
+          <a href="#" class=" icon-2 shadow">2</a>
+          <a href="#" class=" icon-3 shadow">3</a>
+          <a href="#" class="Icon "><i class="fa-solid fa-angles-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class=" py-5 bg-dark sec-6">
+    <div class="container">
+        <div class="row">
+            <div class=" col-6 col-md-6 col-lg-4">
+                <div class="in-card">
+                    <a href="#" class=" text-decoration-none title1 fw-bold h3"><i class="fa-regular fa-gem"  style="color: #F59E0B;"></i> <span class=" text-light">aura</span><span style="color: #C5A880;">fashlon</span></a><br><br><br>
+                    <p class=" paragrab">AURA Fashion គឺជាហាងលក់សម្លៀកបំពាក់ឈានមុខគេ ដែលផ្តល់ជូននូវម៉ូដសម្លៀកបំពាក់ថ្មីៗ ទាន់សម័យ គុណភាពល្អឥតខ្ចោះ និងតម្លៃសមរម្យបំផុតសម្រាប់បុរសនិងនារី។<br><br></p>
+                    <div class=" d-flex gap-2">
+                        <a href="#" class=" text-light icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class=" text-light icon "><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class=" text-light icon"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" class=" text-light icon"><i class="fa-brands fa-youtube"></i></a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="in-card">
+                    <h3 class=" fw-bold text-light h5">ទំព័ររហ័ស</h3>
+                    <div>
+                    <h4><a href="#" class=" text-decoration-none text-light py-2 ">ទំព័រដើម <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light py-2 ">ប្រភេទទំនិញ <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light py-2 ">កន្ត្រកទំនិញ <br></a></h4> 
+                    <h4><a href="#" class=" text-decoration-none text-light py-2 ">Profile</a></h4>
+                    </div> 
+                </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="in-card">
+                    <h3 class=" fw-bold text-light h5">ប្រភេទទំនិញ</h3>
+                    <div>
+                    <h4><a href="#" class=" text-decoration-none text-light p">អាវបុរស <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light">ខោបុរស <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light">អាវនារី <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light">ខោនារី</a></h4>
+                    </div> 
+                </div>
+            </div>
+            <div class=" col-6 col-md-6 col-lg-4">
+                <div class="in-card">
+                    <div class="in-card">
+                    <h3 class=" fw-bold text-light h5">ព័ត៌មានទំនាក់ទំនង</h3>
+                    <div>
+                    <h4><a href="#" class=" text-decoration-none text-light"><i class="fa-solid fa-location-dot"></i> ផ្ទះលេខ ១២A ផ្លូវ ២៧១ សង្កាត់បឹងសាឡាង ខណ្ឌទួលគោក ភ្នំពេញ <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light"> <i class="fa-solid fa-phone"></i>+855 85 777 888 <br></a></h4>
+                    <h4><a href="#" class=" text-decoration-none text-light"> <i class="fa-solid fa-envelope"></i>support@aurafashion.com <br></a></h4>
+                    </div> 
+                </div>
+                </div>
+            </div>
+            <div>
+                <h6 class="roller"></h6>
+                <h4 class=" title">© 2026 AURA Fashion. រក្សាសិទ្ធិគ្រប់យ៉ាង។</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- modal-1 -->
+<div class="modal fade" id="productModal-b" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-md-6">
+            <img src="assets/imgs/4.avif" class="img-fluid rounded w-100" alt="product">
+          </div>
+          <div class="col-md-6">
+            <h3 class=" h2 fw-bold text-black">ស្បែកជើងរត់កីឡា Premium Sneakers</h3>
+            <h4 class="fw-bold text-warning">$45.00</h4>
+            <p class=" paragrab">ស្បែកជើងកីឡារត់ និងដើរកម្សាន្ត។ បច្ចេកវិទ្យាទប់លំនឹងបាត និង cushion ជួយកាត់បន្ថយការឈឺចុកចាប់ជើង។ ស្រាលស្រទន់ និងខ្យល់ចេញចូលបានល្អ។</p>
+            <h4 class=" h6 fw-bold text-black">ទំហំដែលត្រូវជ្រើសរើស (Available Sizes):</h4>
+            <div class=" d-flex gap-2">
+                <a href="#" class="box-size">39</a>
+                <a href="#" class="box-size">40</a>
+                <a href="#" class="box-size">41</a>
+                <a href="#" class="box-size">42</a>
+                <a href="#" class="box-size">43</a>
+            </div>
+            <h4 class=" h6 fw-bold text-black mt-3">ពណ៌ដែលត្រូវជ្រើសរើស (Available Colors)</h4>
+            <div class=" d-flex gap-2">
+                <a href="" class=" box-color-light"></a>
+                <a href="" class=" box-color-dark" ></a>
+            </div>
+            <h4 class=" h6 fw-bold text-black">ចំនួន (Qty)</h4>
+            <div class=" d-flex gap-3">
+                <div class="number d-flex gap-4">
+                    <a href="#" class=" text-decoration-none text-black d-inline-block">-</a>
+                    <h6>1</h6>
+                    <a href="#" class=" text-decoration-none text-black d-inline-block">+</a>
+                </div>
+                <a href="#" class=" text-decoration-none btn btn-warning text-light ">មេីលក្នុងកន្ត្រក <i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">បិទ</button>
+        <button type="button" class="btn btn-dark">បញ្ចូលកន្ត្រក</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

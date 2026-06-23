@@ -1,0 +1,18 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.card{
+    transition: none;
+}
+/* .card-body{
+    transform: translate(0px , 0px);
+} */
+.card:hover{
+    transform: translate(0px ,0px);
+}
+.card-body:hover img{
+    transform: scale(0);
+    transition: none;
+}

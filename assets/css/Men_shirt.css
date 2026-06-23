@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Kantumruy Pro', 'Plus Jakarta Sans', sans-serif !important;
+    color: var(--text-main);
+    background-color: var(--body-bg);
+    line-height: 1.6;
+}
+:root {
+    --primary: #0F172A;
+    --primary-hover: #1E293B;
+    --accent: #C5A880;
+    --accent-hover: #B3956D;
+    --dark: #0F172A;
+    --light: #F8F9FA;
+    --body-bg: #FAFBFD;
+    --text-main: #334155;
+    --text-muted: #64748B;
+    --border-color: #E2E8F0;
+    --success: #10B981;
+    --danger: #EF4444;
+    --warning: #F59E0B;
+    --card-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.04), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+    --card-shadow-hover: 0 20px 30px -10px rgba(15, 23, 42, 0.12), 0 10px 15px -8px rgba(15, 23, 42, 0.08);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(255, 255, 255, 0.4);
+}
+.benner{
+    width: 100%;
+    height: 33vh;
+    background-image: url(../imgs/photo-1483985988355-763728e1935b.avif);
+    object-fit: cover;
+    background-position:center -500px;
+    margin-top: 20px;
+}
+.benner .overflow{
+    width: 100%;
+    height: 100%;
+    background-color: #04355f99;
+}
+.filter-card {
+    width: 100%;
+    max-width: 410px;
+    background: #ffffff;
+    border-radius: 28px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    padding: 24px 22px;
+  }
+.s-1 .card{
+    height: 65vh !important;
+    overflow: hidden;
+    transition: 0.5s;
+}
+ .card:hover{
+    transform: translate(0,-10px);
+}
+.s-1.card-img{
+    width: 100%;
+    height: 60% !important;
+    overflow: hidden;
+} 
+.s-1 .card-body{
+    width: 100%;
+    height: 40% !important;
+}
+img{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    object-fit: cover;
+}
+.card:hover img{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+  /* Header */
+  .filter-title {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #1f2937;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+  }
+ 
+  .filter-title i {
+    font-size: 1.1rem;
+    color: #1f2937;
+  }
+ 
+  .clear-link {
+    color: #2563eb;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .clear-link:hover {
+    text-decoration: underline;
+  }
+ 
+  hr.divider {
+    margin: 14px 0 18px 0;
+    border-top: 1px solid #e5e7eb;
+  }
+ 
+  /* Labels */
+  .section-label {
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 10px;
+    font-size: 1rem;
+  }
+ 
+  /* Search input */
+  .search-wrapper {
+    position: relative;
+    margin-bottom: 26px;
+  }
+ 
+  .search-input {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background-color: #f9fafb;
+    padding: 12px 45px 12px 16px;
+    font-size: 0.95rem;
+    width: 100%;
+  }
+ 
+  .search-input:focus {
+    outline: none;
+    border-color: #93c5fd;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  }
+
+ 
+  .search-icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6b7280;
+    font-size: 1.05rem;
+  }
+ 
+  /* Checkboxes */
+  .category-list {
+    margin-bottom: 28px;
+  }
+ 
+  .form-check {
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+  }
+ 
+  .form-check-input {
+    width: 1.2rem;
+    height: 1.2rem;
+    border-radius: 6px;
+    border: 1.5px solid #d1d5db;
+    margin-top: 0;
+    margin-right: 12px;
+  }
+ 
+  .form-check-input:checked {
+    background-color: #2563eb;
+    border-color: #2563eb;
+  }
+ 
+  .form-check-input:focus {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  }
+ 
+  .form-check-label {
+    font-size: 0.98rem;
+    color: #374151;
+    cursor: pointer;
+  }
+ 
+  /* Price section */
+  .price-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+  }
+ 
+  .price-value-box {
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 6px 16px;
+    font-weight: 600;
+    color: #1f2937;
+    font-size: 0.95rem;
+  }
+ 
+  /* Range slider */
+  .price-range {
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background: #e5e7eb;
+    appearance: none;
+    outline: none;
+    margin-bottom: 8px;
+  }
+ 
+  .price-range::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 999px;
+    background: linear-gradient(to right, #e5e7eb 0%, #e5e7eb 95%, #2563eb 95%, #2563eb 100%);
+  }
+ 
+  .price-range::-webkit-slider-thumb {
+    appearance: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #2563eb;
+    border: 4px solid #ffffff;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+    margin-top: -10px;
+    cursor: pointer;
+  }
+ 
+  .price-range::-moz-range-track {
+    height: 6px;
+    border-radius: 999px;
+    background: #e5e7eb;
+  }
+ 
+  .price-range::-moz-range-thumb {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #2563eb;
+    border: 4px solid #ffffff;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+    cursor: pointer;
+  }
+ 
+  .price-range-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    color: #1f2937;
+    font-weight: 500;
+  }
+  .s-2 .Icon{
+    font-size: 10px;
+    color: #6b7280;
+    text-decoration: none;
+  }
+  .s-2 .icon-1{
+    font-size: 20px;
+    color: white;
+    background-color:var(--accent);
+    border: 1px solid var(--accent);
+    padding: 3px 10px;
+    border-radius: 40px;
+    text-decoration: none;
+    display: inline-block;
+
+  }
+  .s-2 .icon-2{
+    font-size: 20px;
+    color: black;
+    background-color: #6b728066;
+    border: 1px solid #6b728066;
+    padding: 3px 10px;
+    border-radius: 40px;
+    text-decoration: none;
+    display: inline-block;
+
+  }
+  .s-2 .icon-3{
+    font-size: 20px;
+    color: black;
+    background-color: white;
+    border: 1px solid white;
+    padding: 3px 10px;
+    border-radius: 40px;
+    text-decoration: none;
+    display: inline-block;
+
+  }
